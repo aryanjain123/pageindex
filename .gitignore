@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+
+# Cache
+cache/
+
+# Data files (large, not tracked)
+pdfs/
+pdf/
+outputs/
+db/
+docs/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+.gemini/
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Logs
+*.log
+npm-debug.log*
+
+# Misc
+EOF
+todo/
+
